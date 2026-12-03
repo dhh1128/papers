@@ -2,7 +2,7 @@
 title: "ACDCs and W3C VCs: Lossless vs. Lossy"
 author: "Daniel Hardman"
 date: 2025-11-24
-revision_date: 2026-11-20
+revision_date: 2026-12-03
 tags: [acdc, keri, verifiable-credentials, w3c]
 abstract: "This article compares the properties of ACDCs and W3C Verifiable Credentials, and discusses the phenomenon of lossiness with respect to evidence. It suggests that both formats have virtues but they specialize in different use cases."
 keywords: "ACDC, W3C Verifiable Credentials, digital trust, decentralized identity, cryptography"
@@ -11,7 +11,7 @@ language: "en"
 category: Comparisons
 citations: hyperlinks
 item_id: CC-COM-251105
-version: "1.3"
+version: "1.4"
 description: "This article compares the properties of ACDCs and W3C Verifiable Credentials, and discusses the phenomenon of lossiness with respect to evidence. It suggests that both formats have virtues but they specialize in different use cases."
 image: /assets/cards/acdc-vc-diff.png
 ---
@@ -90,7 +90,7 @@ The KEL also allows verifiers to appraise an issuer's actual track record. An au
 
 KERI also implements [pre-rotation](https://trustoverip.github.io/kswg-keri-specification/#pre-rotation). When an issuer rotates keys, they commit to the next key in advance (as a cryptographic hash). Even if an attacker compromises the current key, they cannot rotate to a new key they control, because they do not possess the pre-committed next key. The legitimate issuer retains a cryptographic failsafe to reclaim control.
 
-This is not theoretical. As quantum computing advances, "harvest now, decrypt later" attacks are already underway — adversaries save encrypted sessions today, knowing they can crack them later. NIST and ENISA have issued urgent guidance about post-quantum transitions. [ACDCs are post-quantum ready by design](kspqs.pdf). Pre-rotation allows identifiers to commit to quantum-resistant keys before they are needed, protecting long-lived credentials from future compromise.
+This is not theoretical. As quantum computing advances, "harvest now, decrypt later" attacks are already underway — adversaries save encrypted sessions today, knowing they can crack them later. NIST and ENISA have issued urgent guidance about post-quantum transitions, and in December 2026 the NSA advised national security systems to [accelerate theirs immediately](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/). [ACDCs are post-quantum ready by design](kspqs.pdf). Pre-rotation allows identifiers to commit to quantum-resistant keys before they are needed, protecting long-lived credentials from future compromise.
 
 W3C VCs have no normative support for pre-rotation, witness-and-watcher-based compromise detection, or transparent key event logs. Some DID methods support key rotation, but protections vary widely and are not enforced. In a post-quantum world, this is a lossy model — you cannot recover security guarantees or accountability once they are gone.
 

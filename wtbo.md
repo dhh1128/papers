@@ -10,11 +10,11 @@ language: "en"
 category: Comparisons
 citations: acm
 item_id: CC-COM-260327
-revision_date: 2026-11-21
+revision_date: 2026-12-03
 ed_review_on: 2026-06-08
 ed_review_version: "1.7"
 ed_review_depth: rigorous
-version: "1.10"
+version: "1.11"
 description: "The internet has no native identity layer. To fill that gap, the community built Public Key Infrastructure (PKI) — an administrative model in which Certificate Authorities (CAs) vouch for the binding between cryptographic keys and entities, and Certificate Transparency (CT) logs provide after-the-fact auditability. CT was a genuine improvement in PKI: it made the CA ecosystem more accountable. But it redistributes administrative trust rather than eliminating it, and it runs on cryptographic foundations that are now under an explicit deprecation timeline. The Key Event Receipt Infrastructure (KERI) takes a different approach, shifting the root of trust from administrators to self-certifying identifiers. This paper compares CT with KERI's decentralized witnesses and watchers — their shared commitments, their real differences, and their respective trajectories as the quantum transition moves from planning exercise to engineering deadline."
 image: /assets/cards/wtbo.png
 ---
@@ -148,6 +148,8 @@ The EU has since added a deadline of its own, and the way it did so is the more 
 
 That's because the migration PKI faces is not a matter of updating a library. Every CA root certificate, every intermediate CA, every issued certificate, every TLS implementation in every browser, server, IoT device, VPN, firmware stack, and hardware security module will need updating. Signature keys are harder to replace than encryption keys precisely because they are used in many places and tend to be long-lived [23] — and CA root certificates are among the longest-lived signature artifacts in existence, embedded in hardware and operating system trust stores that are updated infrequently or not at all. MTC offers a path to making the CT portion of this migration less painful [26], but MTC itself must be standardized, implemented, and deployed across the same global infrastructure. The long tail of systems running classical PKI will stretch well past any regulatory deadline. Each one is a gap in the dam. And the cost is neither hypothetical nor purely a future problem: when Google asked customers in 2026 to absorb a *voluntary* RSA-to-ECDSA swap on its own endpoints, it still triggered a global, deadline-driven scramble across every custom trust store and pinning client [10]. That is a preview in miniature of the scale at which the mandatory post-quantum transition will operate.
 
+In December 2026 the NSA told owners, operators, and vendors of National Security Systems to "immediately accelerate the transition to post-quantum cryptography," citing discoveries that frontier AI companies had disclosed about "the security of some cryptographic systems currently in use." [41] After an inventory and a TLS upgrade, the next actions its advisory lists are to stand up post-quantum certificate authorities and roots of trust, then to reissue certificates, re-sign software and firmware, and remove references to old trust anchors. [42] That is the re-rooting described above, now scheduled as urgent work. A second uncertainty sits on top of the schedule. Two days before the NSA spoke, Anthropic published a quantum algorithm for certain module-lattice problems, the family ML-DSA is built on; the NSA did not say whether that was among the discoveries it meant. [43] An independent review group judged the attack far from practical against the standardized parameters, but expected it to be improved, and recommended designing "agile systems so that individual schemes can be replaced quickly if the need arises." [44] A PKI that completes its re-rooting on ML-DSA will have made one migration, not acquired that agility. If lattice signatures ever weaken, it faces the same global re-rooting again. A KERI controller whose next key is committed behind a hash would rotate to another signature family as one more key event.
+
 KERI's position is structurally different. Pre-rotation protects the next controlling key behind a hash from the moment of inception. Early adopters are building on post-quantum-capable foundations today. When signing algorithms need upgrading, KERI controllers can do so without changing their identifier, without re-issuing credentials to relying parties, and without coordinating with any CA or root program. The upgrade is a unilateral event in the KEL.
 
 The KERI ecosystem also has far less to unwind. Today's AIDs do hold classical signing keys, and those keys must still rotate to post-quantum algorithms — but that rotation is a local key event in each KEL, not a global re-rooting. There is no CA hierarchy whose roots need replacement on a coordinated worldwide schedule, no installed base of issued certificates to reissue, and no legacy behavior to remain compatible with while moving to new primitives. The migration KERI faces is real but bounded — one rotation per identifier, made unilaterally and on the controller's own timetable. By design, early KERI adopters are not accumulating architectural debt — they are building on foundations designed for the world that is coming, not the one that existed in 1988.
@@ -264,3 +266,11 @@ The most careful voices studying quantum timelines are shrinking the window for 
 [39] NIS Cooperation Group. 2025. A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography, Part 1, Version 1.1. European Commission. https://ec.europa.eu/newsroom/dae/redirection/document/117507
 
 [40] European Commission. 2026. Commission Implementing Regulation (EU) 2026/1731, Article 5a and Annex Ia. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1731
+
+[41] National Security Agency. 2026. NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems. Press release, December 2, 2026. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+
+[42] National Security Agency. 2026. Immediate Actions to Push Toward Post-Quantum. Cybersecurity Advisory PP-26-4956, Version 1.0, December 2026. https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF
+
+[43] Anthropic. 2026. Four papers on lattices: a Lean 4 formalization. GitHub repository anthropics/formal-math, folder lattices, published November 30, 2026. https://github.com/anthropics/formal-math/tree/main/lattices
+
+[44] Cryptography Incident Review Group. 2026. Initial Assessment of Anthropic's Findings on Lattice Cryptography. November 30, 2026. https://cirg.org/statements/1/
