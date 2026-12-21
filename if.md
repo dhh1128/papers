@@ -7,16 +7,16 @@ category: Primers
 citations: acm
 item_id: CC-PRI-260701
 language: "en"
-version: "0.12"
-revision_date: 2026-12-20
-ed_review_on: 2026-07-11
-ed_review_version: "0.11"
+version: "0.13"
+revision_date: 2026-12-21
+ed_review_on: 2026-12-20
+ed_review_version: "0.12"
 ed_review_depth: rigorous
 pdf_url: https://dhh1128.github.io/papers/if.pdf
 abstract: |
-  A single person is a parent, a CEO, a patient, and a citizen at once, and the law expects those roles to stay separate. This primer argues that identity is about *sameness*, and that a person's sameness runs in two directions: across time, and across the *facets* of a life. Sameness across facets should be visible only to its owner, who decides, one relationship at a time, whether to reveal that two facets are the same person. Facets come from relationships, and most of our relationships are with organizations; every entry in a password manager is one. Those relationships carry formal *capacity*, the difference between signing as a citizen and signing as a CEO, and capacity decides who pays when something goes wrong. That's why credentials tend to have an *affinity* for one facet, though some legitimately span several. It's also why the opaque identifiers behind each facet need two kinds of help before people can live with them: a way to name them, and a way to check by eye that one is the same as another.
+  A single person is a parent, a CEO, a patient, and a citizen at once, and the law expects those roles to stay separate. This primer argues that identity is about *sameness*, and that a person's sameness runs in two directions: across time, and across the *facets* of a life. Sameness across facets should be visible only to its owner, who decides, one relationship at a time, whether to reveal that two facets are the same person. Facets come from relationships, and most of our formal relationships are with organizations; every entry in a password manager is one. Those relationships carry formal *capacity*, the difference between signing as a citizen and signing as a CEO, and capacity decides who pays when something goes wrong. That's why credentials tend to have an *affinity* for one facet, though some legitimately span several. It's also why the opaque identifiers behind each facet need two kinds of help before people can live with them: a way to name them, and a way to check by eye that one is the same as another.
 keywords: "identity, facets, digital identity, relationships, organizational identity, capacity, personas, pseudonyms, self-sovereign identity, decentralized identifiers, privacy, correlation, credentials, accountability"
-description: "A single person is a parent, a CEO, a patient, and a citizen at once, and the law expects those roles to stay separate. This primer argues that identity is about *sameness*, and that a person's sameness runs in two directions: across time, and across the *facets* of a life. Sameness across facets should be visible only to its owner, who decides, one relationship at a time, whether to reveal that two facets are the same person. Facets come from relationships, and most of our relationships are with organizations; every entry in a password manager is one. Those relationships carry formal *capacity*, the difference between signing as a citizen and signing as a CEO, and capacity decides who pays when something goes wrong. That's why credentials tend to have an *affinity* for one facet, though some legitimately span several. It's also why the opaque identifiers behind each facet need two kinds of help before people can live with them: a way to name them, and a way to check by eye that one is the same as another."
+description: "A single person is a parent, a CEO, a patient, and a citizen at once, and the law expects those roles to stay separate. This primer argues that identity is about *sameness*, and that a person's sameness runs in two directions: across time, and across the *facets* of a life. Sameness across facets should be visible only to its owner, who decides, one relationship at a time, whether to reveal that two facets are the same person. Facets come from relationships, and most of our formal relationships are with organizations; every entry in a password manager is one. Those relationships carry formal *capacity*, the difference between signing as a citizen and signing as a CEO, and capacity decides who pays when something goes wrong. That's why credentials tend to have an *affinity* for one facet, though some legitimately span several. It's also why the opaque identifiers behind each facet need two kinds of help before people can live with them: a way to name them, and a way to check by eye that one is the same as another."
 image: /assets/cards/if.png
 ---
 
@@ -26,7 +26,7 @@ image: /assets/cards/if.png
 
 ## Three signatures
 
-Over the course of one day, a woman I'll call Cecilia signs three documents. In the morning, it's a permission slip so her daughter can go on a school trip. At noon, it's an invoice for €100,000, on behalf of the company she runs. In the evening, it's a lease on an apartment she's renting for herself.
+One day, a woman I'll call Cecilia signs three documents. In the morning, it's a permission slip so her daughter can go on a school trip. At noon, it's an invoice for €100,000, on behalf of the company she runs. In the evening, it's a lease on an apartment she's renting for herself.
 
 The three signatures look the same, since the same hand made them with the same pen. But the law doesn't read them the same way. The permission slip binds Cecilia as a parent. The invoice binds Acme, the company she's CEO of, and Acme owes the money, not Cecilia. The lease binds Cecilia as a private tenant. If you mix these up, and let the company answer for the apartment or the parent answer for the invoice, you get fraud or nonsense.
 
@@ -36,7 +36,7 @@ We sort this out every day without thinking about it. When we move it into softw
 
 Strip away the politics and the paperwork, and identity is a plain idea: *sameness*. It's what lets us take what we know about a thing at one moment and match it to the same thing at another.
 
-Other fields use the word the same way. In mathematics, an *identity* is an equation that holds for any value you choose, such as `a² − b² = (a − b)(a + b)`. In accounting, `Assets = Liabilities + Owner's Equity` is called an identity because it always balances. These usages don't prove anything about people, but in each of them the word names a guarantee that two things are the same.
+Other fields use the word the same way. In mathematics, an *identity* is an equation that holds for any value you choose, such as `a² − b² = (a − b)(a + b)`. In accounting, `Assets = Liabilities + Owner's Equity` is called an identity because it always balances. These usages don't prove anything about people, but in each, the word names a guarantee of sameness.
 
 Human identity is that idea applied to people. Cecilia's children see the same mother from one bedtime to the next. Her company sees the same executive from one board meeting to the next.
 
@@ -56,9 +56,11 @@ Think of a cut gemstone. It's one stone with many facets, and each facet catches
 
 Cecilia does. She knows that Cecilia-the-CEO, Cecilia-the-patient, and Cecilia-the-cellist are one person, because she is that person. The people she deals with don't know that, and in a well-designed system they can't find out. Her doctor sees a patient, and has no way to tell that this patient is the executive who signed an invoice across town. Her string quartet sees a cellist. Each of them holds the gem at a fixed angle.
 
-So the two kinds of sameness behave differently. Sameness across time should be visible to the other party; Cecilia's employer needs to recognize the same employee from one day to the next, or there's no relationship. Sameness across facets should be visible to Cecilia and nobody else. I think of a facet as a unit of isolation first, and everything else second.
+So the two kinds of sameness behave differently. Sameness across time should be visible to the other party; Cecilia's employer needs to recognize the same employee from one day to the next, or there's no relationship. Sameness across facets should be visible to Cecilia and nobody else. That makes a facet, before anything else, a unit of isolation.
 
 That doesn't mean Cecilia can never connect her facets. She might mention to a colleague that she plays cello in a quartet on weekends, linking her work facet to her musical one, for that person, on that occasion. That's her choice to make, one relationship at a time, and a good identity system should let her make it. It shouldn't link her facets by default, or let a stranger work out the link, or leak it behind her back.
+
+There's one important exception. When something goes wrong, a court can compel Cecilia to reveal that two of her facets are the same person, just as it can compel other disclosures. That's how accountability survives isolation. But the link is made through due process, one case at a time, and not by default.
 
 ## Privacy
 
@@ -70,7 +72,7 @@ I've made this case before and won't repeat it here. Different people should see
 
 ![Two facets that must not touch: linking the patient to the employee across the boundary is forbidden.](assets/if/boundary.png)
 
-Privacy is a good reason to keep facets apart, but it only explains why we might *choose* to. It doesn't explain where most facets come from, and mostly we don't choose them at all.
+Privacy is a good reason to keep facets apart, but it only explains why we might *choose* to. It doesn't explain where most facets come from, and mostly we don't choose them.
 
 ## Where facets come from
 
@@ -78,13 +80,13 @@ Most of Cecilia's facets aren't ones she carved out for privacy. They pile up, o
 
 We're known differently by every party we deal with [1]. Her bank knows a borrower, her clinic knows a patient, and a shopping site knows an account it met once at checkout. Each relationship gives her another facet. A password manager is the easiest place to see this. Every entry in mine is a relationship with some organization, and so a facet of me, with its own login and its own slice of my life. Mine has nearly a thousand entries. Few people would call them facets, but that's what they are.
 
-Organizations show up a lot here, but there's nothing special about an organization as such. Organizations are just where most of our relationships come from. Joining a company brings a cluster of new relationships at once: payroll, the badge office, the pension fund, colleagues, a manager. When I started a new job recently, my password manager grew by a lot.
+Organizations show up a lot here, but there's nothing special about an organization. Organizations are just where most of our formal relationships come from, the kind that need a login or a signature. Joining a company brings a cluster of new relationships at once: payroll, the badge office, the pension fund, colleagues, a manager. When I started a new job recently, my password manager grew by a lot.
 
-Organizational relationships also come with formal duties, authority, and accountability, which raises the stakes. The day Cecilia was hired, Cecilia-the-employee came into being, with duties she didn't have the day before. When she was promoted, Cecilia-the-CEO appeared, able to bind the company in ways an ordinary employee can't. Each of these facets answers for its own acts.
+Organizational relationships also come with formal duties, authority, and accountability, which raises the stakes. The day Cecilia was hired, Cecilia-the-employee came into being, with duties she didn't have the day before. When she was promoted, Cecilia-the-CEO appeared, able to bind the company in ways an ordinary employee can't. Each of these facets acts in its own capacity, and the capacity decides who is bound.
 
-That's why the law cares so much about *capacity*. In one legal sense, capacity is about competence: whether a person is old enough and of sound mind to act at all [4]. The sense I mean is different. It's the *standing* in which a person acts, personal or representative [5]. Capacity answers a question with money attached: *when this goes wrong, who pays?*
+That's why the law cares so much about *capacity*. In one legal sense, capacity is about competence: whether a person is old enough and of sound mind to act at all [4]. The sense I mean is different. It's the *standing* in which a person acts, personal or representative [5]. In this primer, capacity and facet go together. The facet says who is acting, the capacity says in what standing, and each facet acts in one capacity. Capacity answers a question with money attached: *when this goes wrong, who pays?*
 
-Go back to Cecilia's three signatures. When she signs the lease, she acts in her capacity as a private individual, and she alone is on the hook. When she signs the €100,000 invoice, she acts as CEO, and the company is on the hook; she's only its hand. For negotiable instruments, the law spells this out: a signature made plainly in a representative capacity binds the represented company and not the signer [5]. Some acts are valid in more than one capacity. Cecilia could sign a loan as a private citizen or as an officer of her company, and the choice decides who has to repay it. You can't tell which by looking at the signature.
+Go back to Cecilia's three signatures. When she signs the lease, she acts in her capacity as a private individual, and she alone is on the hook. When she signs the €100,000 invoice, she acts as CEO, and the company is on the hook; she's only its hand. For negotiable instruments, the law spells this out: a signature made plainly in a representative capacity binds the represented company and not the signer [5]. Some things can be done from more than one facet. Cecilia could sign a loan as a private person or as Acme's officer, but those are really two different acts: signing for herself and signing for Acme. Each is done from its own facet, in its own capacity, and the choice decides who has to repay. You can't tell which by looking at the signature.
 
 ![One hand, three signatures: the same signature binds a different party depending on the capacity it was made in.](assets/if/signatures.png)
 
@@ -114,17 +116,17 @@ I avoid it anyway. In agentic AI, "persona" already means something else: an age
 
 *Pseudonym* is a related term. The European Union's digital identity framework uses it for a deliberately unlinkable partition: a separate handle for each party you deal with, so that even services that collude can't stitch your dealings back together [11]. A pseudonym is finer-grained than a facet, since you might present the same CEO facet to many counterparties, but the two are close relatives.
 
-I prefer *facet* because it's neutral. A gem has facets whether a person wears it, a company holds it, or a machine handles it. The word doesn't suggest a performance, and it doesn't already mean something else in a neighboring field.
+I prefer *facet* because it's neutral. It works the same way for a person, a company, or a machine. The word doesn't suggest a performance, and it doesn't already mean something else in a neighboring field.
 
 ## Living with the anchors
 
-In a digital system, each facet has to be anchored to something a computer can check, and each facet needs its own anchor. A single identifier shared across facets would be the correlation handle that isolation is supposed to deny: any two parties holding it could compare notes and put the facets back together into one person. So the anchor is per-facet, and it's an opaque, high-entropy identifier, such as a decentralized identifier, an autonomic identifier, or a public key. A string like `did:example:EMyYnLzlJDJskqojipIMivAKHWeZofhWiYjB79uszynS` is what a machine needs, and it's miserable for a human. Give a person one facet per relationship and you've given them hundreds of these, each one unreadable, impossible to remember, and easy to confuse with the next.
+In a digital system, each facet needs its own anchor, something a computer can check. A single identifier shared across facets would be the correlation handle that isolation is supposed to deny: any two parties holding it could compare notes and put the facets back together into one person. So the anchor is per-facet, and it's an opaque, high-entropy identifier, such as a decentralized identifier, a self-certifying identifier of the kind KERI calls autonomic, or a public key. A string like `did:example:EMyYnLzlJDJskqojipIMivAKHWeZofhWiYjB79uszynS` is what a machine needs, and it's miserable for a human. Give a person one facet per relationship and you've given them hundreds of these, each one unreadable, impossible to remember, and easy to confuse with the next.
 
 Two tools help, and they answer different questions.
 
 The first question is "Which one is this?" That's a problem of picking the right identifier and finding it again. The answer is a local *alias*, a label the owner attaches to the opaque string, so that `me-as-ceo-at-acme` stands in for the 44-character key. Aliases are the subject of a companion piece, Opaque Identifier Aliases [12], and of a naming convention, COIA [13], that generates them consistently.
 
-The second question is "Is this the same one?" That's a problem of verification, and especially of catching an impostor who swaps in a look-alike key. Here the trick is to change the *modality* of the task, meaning the sense it relies on. Render the identifier as a picture a person can compare at a glance, and a substituted key stands out. Check two 44-character strings letter by letter, and a single altered character hides. Rendering identifiers as pictures is the job of entviz [14], and I've estimated its perceptual limits elsewhere [15].
+The second question is "Is this the same one?" That's a problem of verification, and especially of catching an impostor who swaps in a look-alike key. Here the trick is to change the sense the task relies on, its *modality*. SSH's randomart, which turns a key fingerprint into a small grid of characters, is an older example. Render the identifier as a picture a person can compare at a glance, and a substituted key stands out. Check two 44-character strings letter by letter, and a single altered character hides. Rendering identifiers as pictures is the job of entviz [14], and I've estimated its perceptual limits elsewhere [15].
 
 Naming helps with facets, because it tells you which facet you're dealing with. Visual comparison helps with sameness, because it lets a person confirm that an identifier is the one they saw before, which is the definition of identity this primer started with.
 
@@ -132,7 +134,7 @@ Naming helps with facets, because it tells you which facet you're dealing with. 
 
 It's tempting to treat all of this as complexity to hide: the facets, the capacities, the credentials tied to facets. We could wish for one simple "you" that everyone sees. I think that wish is a mistake. A single universal "you" would trade the complexity for privacy hazards, legal ambiguity, and gaps in accountability. The complexity comes from the way real lives are shaped.
 
-What we should do instead is model identity as it is, one whole with many facets, each accountable for its own acts. Then we should build software that does the bookkeeping, so people get the benefit without the chores. The companion pieces are about how. This one makes a narrower claim, which the others depend on. A person is legitimately many. Most of the many come from relationships, and most of those relationships are with organizations. Keeping them straight isn't a burden an identity system imposes on us; it's the first thing the system owes us.
+What we should do instead is model identity as it is, one whole with many facets, each acting in its own capacity. Then we should build software that does the bookkeeping, so people get the benefit without the chores. The companion pieces explain how. This one makes a narrower claim, which the others depend on. A person is legitimately many. Most of the many come from relationships, and most of the formal ones are with organizations. Keeping them straight isn't a burden an identity system imposes on us; it's the first thing the system owes us.
 
 ## References
 [1] Hardman, D. and Law, J. 2019. Three Dimensions of Identity. Codecraft Papers. Retrieved from https://dhh1128.github.io/papers/3dim.html
