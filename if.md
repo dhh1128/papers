@@ -7,7 +7,7 @@ category: Primers
 citations: acm
 item_id: CC-PRI-260701
 language: "en"
-version: "0.13"
+version: "0.14"
 revision_date: 2026-12-21
 ed_review_on: 2026-12-20
 ed_review_version: "0.12"
@@ -124,7 +124,7 @@ In a digital system, each facet needs its own anchor, something a computer can c
 
 Two tools help, and they answer different questions.
 
-The first question is "Which one is this?" That's a problem of picking the right identifier and finding it again. The answer is a local *alias*, a label the owner attaches to the opaque string, so that `me-as-ceo-at-acme` stands in for the 44-character key. Aliases are the subject of a companion piece, Opaque Identifier Aliases [12], and of a naming convention, COIA [13], that generates them consistently.
+The first question is "Which one is this?" That's a problem of picking the right identifier and finding it again. The answer is a local *alias*, a label the owner attaches to the opaque string, so that `me-ceo-acme` stands in for the 44-character key. Aliases are the subject of a companion piece, Opaque Identifier Aliases [12], and of a naming convention, COIA [13], that generates them consistently.
 
 The second question is "Is this the same one?" That's a problem of verification, and especially of catching an impostor who swaps in a look-alike key. Here the trick is to change the sense the task relies on, its *modality*. SSH's randomart, which turns a key fingerprint into a small grid of characters, is an older example. Render the identifier as a picture a person can compare at a glance, and a substituted key stands out. Check two 44-character strings letter by letter, and a single altered character hides. Rendering identifiers as pictures is the job of entviz [14], and I've estimated its perceptual limits elsewhere [15].
 
@@ -161,7 +161,7 @@ What we should do instead is model identity as it is, one whole with many facets
 
 [12] Hardman, D. 2026. Opaque Identifier Aliases. Codecraft Papers. Retrieved from https://dhh1128.github.io/papers/oia.html
 
-[13] Hardman, D. 2025. Conventions for Opaque Identifier Aliases (COIA). Retrieved from https://dhh1128.github.io/coia
+[13] Hardman, D. 2026. Conventions for Opaque Identifier Aliases (COIA) 2.0. Retrieved from https://dhh1128.github.io/coia
 
 [14] Hardman, D. 2026. Amplifying Difference: Perceptual Design and Verification of Human-Centric Entropy Visualizations. Codecraft Papers. Retrieved from https://dhh1128.github.io/papers/amp-diff.html (SSRN DOI: https://doi.org/10.2139/ssrn.6979798)
 
