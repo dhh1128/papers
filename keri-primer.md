@@ -11,8 +11,8 @@ citations: acm
 item_id: CC-PRI-251208
 description: "An introduction to KERI, ACDCs, and CESR, explaining their roles in decentralized identity and verifiable data."
 image: /assets/cards/keri-primer.png
-version: "1.4"
-revision_date: 2026-11-21
+version: "1.5"
+revision_date: 2026-12-22
 ---
 
 ## 1. Administrative trust failure
@@ -48,7 +48,7 @@ To solve these problems, we require an architecture that shifts the root of trus
 4.  *Revocation is immediate and safe:* The status of keys and credentials must be verifiable without privacy leaks or "fail open" risks.
 5.  *Recovery is robust:* The system must allow straightforward, self-service, provable recovery from key loss without central intervention.
 
-The technologies analyzed in this report—Key Event Receipt Infrastructure (KERI), Authentic Chained Data Containers (ACDC), and Composable Event Streaming Representation (CESR)—form a stack that meets these requirements. They replace administrative trust with cryptographic trust, enabling a Decentralized Key Management Infrastructure (DKMI) where the history of the identifier is the only authority required to verify it.
+The technologies analyzed in this report—Key Event Receipt Infrastructure (KERI), Authentic Chained Data Containers (ACDC), and Composable Event Streaming Representation (CESR)—form a stack that meets these requirements. They replace certain kinds of administrative trust with cryptographic trust, enabling a Decentralized Key Management Infrastructure (DKMI) where the history of the identifier is the only authority required to verify it.
 
 ## 2. KERI
 
