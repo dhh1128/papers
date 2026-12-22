@@ -7,8 +7,8 @@ citations: acm
 item_id: CC-PRI-261103
 language: "en"
 pdf_url: https://dhh1128.github.io/papers/faces-nametags.pdf
-version: "1.0"
-revision_date: 2026-11-21
+version: "1.1"
+revision_date: 2026-12-22
 keywords: "administrative trust, cryptographic trust, PKI, X.509, certificate authorities, self-certifying identifiers, KERI, ACDC, STIR/SHAKEN, root of trust"
 abstract: "Digital trust answers two different questions: is this the same party as before, and who is this party in the world of names and laws? Mathematics can answer the first; only administration can answer the second. Classic PKI answers both administratively, which turns every failure of an authority into a failure of identity. Separating the two, as KERI does with self-certifying identifiers and issued attestations, confines administrative trust to the claims that need it."
 description: "Digital trust answers two different questions: is this the same party as before, and who is this party in the world of names and laws? Mathematics can answer the first; only administration can answer the second. Classic PKI answers both administratively, which turns every failure of an authority into a failure of identity. Separating the two, as KERI does with self-certifying identifiers and issued attestations, confines administrative trust to the claims that need it."
@@ -54,7 +54,7 @@ The effect is to fence administrative trust in. Administration still fails, and 
 
 ## What math doesn't do
 
-Cryptographic trust isn't trust in nothing. It relies on sound algorithms, and on controllers who guard their keys. A face can't be stolen, but a key can, and then the math faithfully recognizes the thief. A weak key ruins sameness in either world, but the damage differs. eMudhra's weak keys let anyone impersonate any website in every major browser, while a weak AID key compromises one AID. KERI limits that damage by committing in advance to the next key, so a controller whose signing key is stolen can rotate it out of the thief's hands [20]. It also says nothing at first contact. The first time you see a face, recognizing it tells you nothing about who it belongs to, which is why you still need the name tag. KERI also uses witnesses and watchers to catch a controller who tells different stories to different audiences. They're infrastructure rather than authorities, though: each witness signs a receipt for every key event it sees, and a verifier checks that the receipts agree, so a witness that lies gets caught instead of believed.
+Cryptographic trust isn't trust in nothing. It relies on sound algorithms, and on controllers who guard their keys. A face can't be stolen, but a key can, and then the math faithfully recognizes the thief. A weak key ruins sameness in either world, but the damage differs. eMudhra's weak keys let anyone impersonate any website in every major browser, while a weak AID key compromises one AID. KERI limits that damage by committing in advance to the next key, so a controller whose signing key is stolen can rotate it out of the thief's hands [20]. It also says nothing at first contact. The first time you see a face, recognizing it tells you nothing about who it belongs to, which is why you still need the name tag. KERI also uses witnesses and watchers to catch a controller who tells different stories to different audiences. They're infrastructure rather than authorities, though: each witness signs a receipt for every key event it sees, and a verifier checks that the receipts agree, so a witness that lies can be caught instead of believed.
 
 ## Both, in their places
 
