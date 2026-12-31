@@ -35,6 +35,7 @@ layout: meta
 - [Hyperledger Aries RFCs](https://identity.foundation/aries-rfcs/latest/) (2017-11) — founder and single largest contributor; 47 RFCs authored or co-authored (DIDComm v1, Protocols, Decorators, Attachments, and more)
 
 ## Analyses
+- [Administrative Trust in PKI: An Inventory](admin-trust-pki.md) (2026-12-31)
 - [Who Is Signing?](who-sign.md) (2026-02-07)
 - [Signing Doesn't Always Claim Authorship](sign-author.md) (2026-02-07)
 - [Authenticity vs. Veracity](authenticity-vs-veracity.md) (2025-12-28)
