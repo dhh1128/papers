@@ -13,6 +13,7 @@ keywords: "administrative trust, cryptographic trust, PKI, X.509, key continuity
 abstract: "Public key infrastructure (PKI)'s design choice to put a claim about a name and a claim about a key under one authority and one lifespan is suboptimal."
 image: /assets/cards/vet-once.png
 description: "Public key infrastructure (PKI)'s design choice to put a claim about a name and a claim about a key under one authority and one lifespan is suboptimal."
+listed: false
 ---
 
 Imagine a military base that issues no passes and keeps no record of who comes and goes. At 0800 hours, a contractor arrives at the gate for the first time. The guard phones the security office, which checks her name, ID, contract, and background vet. Fifteen minutes later the office vouches for her, and he lets her in.

@@ -14,6 +14,7 @@ abstract: "A public key infrastructure (PKI) proves some things with mathematics
 
 image: /assets/cards/admin-trust-pki.png
 description: "A public key infrastructure (PKI) proves some things with mathematics and takes others on the word of people. This paper inventories the second kind, on the web and beyond it. An item is included if a verifier relies on someone other than the party it is dealing with, and that reliance can fail while every signature still verifies. Standards text or a documented case supports each one. Each is labeled by what could settle the matter: only people, mathematics, or evidence that someone has to look at. Most of the dependencies are unavoidable. The clearest exception is sameness, meaning whether a party is the one encountered before, whoever that may be."
+listed: false
 ---
 
 On April 30, 2025, the Indian certificate authority eMudhra held a key ceremony. A custom script used at the ceremony had a flaw that cut eight private keys down to a single byte each, which leaves fewer than 256 possibilities. The ceremony was "witnessed by the compliance function", the hierarchy passed through its audit cycles, and certificates for the eight keys sat in public view for about 18 months [1]. When outsiders finally looked, in October 2026, they recovered the keys almost instantly [2]. Within days, others had used six of the keys to sign 107,107 certificates, nearly all of them demonstrations naming google.com [3].
