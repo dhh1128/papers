@@ -7,13 +7,14 @@ citations: acm
 item_id: CC-POS-261203
 language: "en"
 pdf_url: https://dhh1128.github.io/papers/vet-once.pdf
-version: "1.0"
+version: "0.9"
 revision_date: 2026-12-31
 keywords: "administrative trust, cryptographic trust, PKI, X.509, key continuity, certificate renewal, KERI"
 abstract: "Public key infrastructure (PKI)'s design choice to put a claim about a name and a claim about a key under one authority and one lifespan is suboptimal."
 image: /assets/cards/vet-once.png
 description: "Public key infrastructure (PKI)'s design choice to put a claim about a name and a claim about a key under one authority and one lifespan is suboptimal."
 listed: false
+sitemap: false
 ---
 
 Imagine a military base that issues no passes and keeps no record of who comes and goes. At 0800 hours, a contractor arrives at the gate for the first time. The guard phones the security office, which checks her name, ID, contract, and background vet. Fifteen minutes later the office vouches for her, and he lets her in.

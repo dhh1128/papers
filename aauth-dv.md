@@ -7,9 +7,10 @@ citations: acm
 item_id: CC-ANA-261201
 language: "en"
 pdf_url: https://dhh1128.github.io/papers/aauth-dv.pdf
-version: "0.2"
+version: "0.9"
 revision_date: 2026-12-18
 listed: false
+sitemap: false
 keywords: "AAuth, agent authorization, OpenID Connect, HTTP message signatures, delayed verification, retrograde attack, anchored signatures, key rotation, revocation, post-quantum"
 abstract: |
   The AAuth agent-authorization protocol lets a verifier that sees a signed request late treat the request's self-declared creation time as a signing-time anchor. This analysis shows that the rule enables retrograde attacks, that the post-quantum remedy proposed in the working group addresses only one way an attacker can obtain a key, and that OIDC-style key discovery cannot answer the historical question the rule asks. It then states the conditions under which delayed verification could be made safe.
