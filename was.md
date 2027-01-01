@@ -11,8 +11,8 @@ citations: hyperlinks
 item_id: CC-PRI-250201
 description: "This article explains why simple digital signatures are insufficient for strong evidence, describes the retrograde attack problem, and explores mitigations and their limitations."
 image: /assets/cards/was.png
-version: "1.1"
-revision_date: 2026-09-28
+version: "1.2"
+revision_date: 2026-12-31
 ---
 
 By themselves, digital signatures are much weaker evidence than casual thinkers might imagine. The reason is that the secret upon which they depend (a private key) can be compromised or revoked, but *simple signatures are difficult to sequence relative to a compromise or revocation event*. An inability to reason about sequence enables retrograde attacks. (This is a well known problem among cryptography users; see "Note on lack of expiration date on code-signing keys" in [this blog post](https://blog.invisiblethings.org/keys/) for a typical discussion of the issue.)
@@ -53,7 +53,7 @@ Faced with this problem, many authentication mechanisms eliminate risk by design
 
 This is like saying that Alice can submit signed bids at an auction, but she must stay on a phone so the auctioneer can verify her signature by verbally confirming with her each time. It creates all kinds of logistical problems and maintenance headaches, and there's no proof of what happened on the phone, other than the auctioneer's say-so.
 
-In general, X509 certificates embrace this limitation &mdash; you can ask whether one is valid *now* (e.g., as you're loading a web page), but you can't ask whether it was valid a week ago, when someone signed with the private key that's bound to that certificate via its public key. (Entries in CRLs do contain a revocation date, but CRLs as a source of revocation *sequence* are quite problematic. Besides, OCSP is becoming more common, and it only gives a current status. And with either CRLs or OCSP, verifiers have a "phone home" model, which is obnoxious for other reasons. For all practical purposes, certs support only queries about *now*.)
+In general, X509 certificates embrace this limitation &mdash; you can ask whether one is valid *now* (e.g., as you're loading a web page), but you can't ask whether it was valid a week ago, when someone signed with the private key that's bound to that certificate via its public key. (Entries in CRLs do contain a revocation date, but CRLs as a source of revocation *sequence* are quite problematic. OCSP gives only a current status, and it's on its way out of the public web; Let's Encrypt [shut its service down in 2025](https://letsencrypt.org/2025/08/06/ocsp-service-has-reached-end-of-life). With either CRLs or OCSP, verifiers have a "phone home" model, which is obnoxious for other reasons. By themselves, certs support only queries about *now*. A timestamp authority can supply the missing history, but only on its own word.)
 
 What may not be obvious is that many other security mechanisms share this same limitation. JWTs are almost always verified against a key state that is only ephemerally testable (whether they contain an `x5u`, an embedded JWK, or an embedded JWKS). OAuth2 and OIDC and SD-JWTs use JWTs as tokens; they inherit the same limitation.
 
