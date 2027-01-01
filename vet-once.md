@@ -35,7 +35,7 @@ Combining these questions, as PKI does, is a mistake. They have different lifecy
 
 It doesn't have to be this way. CAs could vouch for names and attributes, and old keys could prove a handoff to their successors, with no CA involvement. Names and attributes would only have to rotate if their values changed. Rotation would be cheap, mechanical, self-service, and verifiable. And it could happen without phoning the CA.
 
-Some systems already do this [6]. They keep the security office and its deep, human-centric evaluation, but they only do that when an identity is onboarded or revoked; the rest of the time, they turn the gate into a mathematical recognition test. This is objective, safe, fast, and cheap. That's a win for everyone.
+Some systems (including KERI, which I contribute to) already do this [6]. They keep the security office and its deep, human-centric evaluation, but they only do that when an identity is onboarded or revoked; the rest of the time, they turn the gate into a mathematical recognition test. This is objective, safe, fast, and cheap. That's a win for everyone.
 
 ## References
 [1] Ellison, C., Frantz, B., Lampson, B., Rivest, R., Thomas, B., and Ylonen, T. 1999. SPKI Certificate Theory. RFC 2693. IETF. (Describes Kohnfelder's 1978 MIT thesis.) DOI: https://doi.org/10.17487/RFC2693
