@@ -17,9 +17,9 @@ listed: false
 sitemap: false
 ---
 
-Imagine a military base that issues no passes and keeps no record of who comes and goes. At 0800 hours, a contractor arrives at the gate for the first time. The guard phones the security office, which checks her name, ID, contract, and background vet. Fifteen minutes later the office vouches for her, and he lets her in.
+Imagine a military base that issues no passes and keeps no record of who comes and goes. At 0800 hours, a contractor arrives at the gate for the first time. The guard phones the security office, which checks her name, ID, contract, and dossier. Fifteen minutes later the office vouches for her, and he lets her in.
 
-At 1200 hours she walks out to buy a sandwich. Twenty minutes later she's back, but the gate has had a shift change, and the new guard has never seen her. So he phones the security office, which looks up her name, ID, contract, and background vet all over again.
+At 1200 hours she walks out to buy a sandwich. Twenty minutes later she's back, but the gate has had a shift change, and the new guard has never seen her. So he phones the security office, which looks up her name, ID, contract, and dossier all over again.
 
 It goes a bit faster this time, because her paperwork is in order, but this check is still a waste, because now the gate doesn't need all the findings of the security office. It only needs to know one thing: *is this woman recognized as someone authorized to enter?* But it can't ask that simpler question, because the security office only answers a combined question: *what is this woman's name and attributes, and how can she be recognized?*
 
