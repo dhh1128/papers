@@ -31,11 +31,11 @@ Except for root certificates, PKI has no concept of continuity from one cert to 
 
 Names also collide. A researcher registered a company called Stripe, Inc in Kentucky and got a certificate in that name, though the well-known Stripe is a different company. In 2018 the CA revoked the certificate, then said it had done so in error [5]. The dispute was entirely about the name, but the key lost its standing too.
 
-Combining these questions, as PKI does, is a mistake. They have different lifecycles and can be proved with different evidence. When they're combined, both become subjective, error-prone, slow, human, and expensive to maintain.
+Real bases are smarter than my imaginary one. They issue passes, so that one check covers many visits. PKI does the same, and a certificate is its pass. But a pass that answers both questions has only one expiration date. If it's long, the gate trusts facts that have gone stale. If it's short, the security office keeps vetting people it already knows. PKI has been moving toward short: by 2029, certificates for public websites will last no more than 47 days [6]. No setting is right, because the two questions have different lifecycles. When they're combined, both become subjective, error-prone, slow, human, and expensive to maintain.
 
 It doesn't have to be this way. CAs could vouch for names and attributes, and old keys could prove a handoff to their successors, with no CA involvement. Names and attributes would only have to rotate if their values changed. Rotation would be cheap, mechanical, self-service, and verifiable. And it could happen without phoning the CA.
 
-Some systems (including KERI, which I contribute to) already do this [6]. They keep the security office and its deep, human-centric evaluation, but they only do that when an identity is onboarded or revoked; the rest of the time, they turn the gate into a mathematical recognition test. This is objective, safe, fast, and cheap. That's a win for everyone.
+Some systems (including KERI, which I contribute to) already do this [7]. They keep the security office and its deep, human-centric evaluation, but they only do that when an identity is onboarded or revoked; the rest of the time, they turn the gate into a mathematical recognition test. This is objective, safe, fast, and cheap. That's a win for everyone.
 
 ## References
 [1] Ellison, C., Frantz, B., Lampson, B., Rivest, R., Thomas, B., and Ylonen, T. 1999. SPKI Certificate Theory. RFC 2693. IETF. (Describes Kohnfelder's 1978 MIT thesis.) DOI: https://doi.org/10.17487/RFC2693
@@ -48,4 +48,6 @@ Some systems (including KERI, which I contribute to) already do this [6]. They k
 
 [5] Comodo CA. 2018. On Comodo CA's Recent Revocation of an SSL Certificate for Kentucky-based Stripe, Inc. https://www.sectigo.com/resource-library/on-comodo-cas-recent-revocation-of-an-ssl-certificate-for-kentucky-based-stripe-inc
 
-[6] Smith, S. M. Key Event Receipt Infrastructure (KERI) Specification. Trust Over IP Foundation, living draft. Retrieved December 31, 2026 from https://trustoverip.github.io/kswg-keri-specification/
+[6] CA/Browser Forum. 2026. Baseline Requirements for the Issuance and Management of Publicly-Trusted TLS Server Certificates. Version 2.3.2, December 3, 2026. https://github.com/cabforum/servercert/blob/516bc788f226/docs/BR.md
+
+[7] Smith, S. M. Key Event Receipt Infrastructure (KERI) Specification. Trust Over IP Foundation, living draft. Retrieved December 31, 2026 from https://trustoverip.github.io/kswg-keri-specification/
