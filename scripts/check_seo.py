@@ -116,6 +116,8 @@ def check_doc(slug, meta, html):
 def main():
     site = sys.argv[1] if len(sys.argv) > 1 else "_site"
     docs = list(internal_items())
+    # meta.html leaves `listed: false` documents out of hasPart.
+    listed = [it for it in docs if it.meta.get("listed", True) is not False]
     for it in docs:
         slug = it.url[:-3]
         path = os.path.join(site, slug + ".html")
@@ -131,9 +133,9 @@ def main():
         cp = [n for n in nodes if n.get("@type") == "CollectionPage"]
         if not cp:
             complain("index.html: no CollectionPage JSON-LD")
-        elif len(cp[0].get("hasPart", [])) != len(docs):
+        elif len(cp[0].get("hasPart", [])) != len(listed):
             complain(f"index.html: CollectionPage hasPart "
-                     f"{len(cp[0].get('hasPart', []))} != {len(docs)} documents")
+                     f"{len(cp[0].get('hasPart', []))} != {len(listed)} listed documents")
     else:
         complain("index.html not built")
 

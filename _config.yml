@@ -39,6 +39,19 @@ exclude:
   - tests/
   - requirements.txt
 defaults:
+  # Unlisted drafts: a PDF has no front matter, so `sitemap: false` goes here.
+  - scope:
+      path: "aauth-dv.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "admin-trust-pki.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "vet-once.pdf"
+    values:
+      sitemap: false
   - scope:
       path: ""
     values:

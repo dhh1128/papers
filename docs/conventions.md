@@ -42,7 +42,7 @@ for a per-field coverage punch-list.
 | `pdf_url` | ERROR³ | string | Absolute URL of **this site's** copy of the rendered PDF: `https://dhh1128.github.io/papers/<slug>.pdf`. |
 | `doi` | —⁴ | string | A full DOI (`10.<prefix>/<suffix>`) when the work has one. Omit otherwise. |
 | `language` | — | string | Defaults to `en`. |
-| `listed` | — | bool | Defaults to `true`. Set `false` to keep an otherwise-valid document (e.g. a not-yet-ready draft) out of `index.md`; the document still validates and builds. |
+| `listed` | — | bool | Defaults to `true`. Set `false` to keep an otherwise-valid document (e.g. a not-yet-ready draft) out of `index.md` and the `hasPart` metadata in `_layouts/meta.html`; the document still validates and builds. To keep it out of `sitemap.xml`, also add `sitemap: false`, and list its PDF under `defaults` in `_config.yml`. |
 | `ed_review_on` | — | date | Date an editorial-panel review was completed. See below. |
 | `ed_review_version` | — | str | The `version` that was reviewed — lets a later revision reveal a review as stale. |
 | `ed_review_depth` | — | enum | `rigorous` (full multi-persona panel) or `stylistic` (typo/consistency pass). |

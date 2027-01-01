@@ -25,7 +25,7 @@ listing every document as hasPart — so indexers see a curated archive.{%- endc
     "publisher": { "@type": "Organization", "name": "Codecraft" }
   },
   "hasPart": [
-    {%- assign documents = site.html_pages | where_exp: "p", "p.item_id" -%}
+    {%- assign documents = site.html_pages | where_exp: "p", "p.item_id" | where_exp: "p", "p.listed != false" -%}
     {%- for p in documents -%}
     { "@type": "CreativeWork", "name": {{ p.title | jsonify }}, "url": {{ p.url | absolute_url | jsonify }}, "identifier": {{ p.item_id | jsonify }} }{% unless forloop.last %},{% endunless %}
     {%- endfor -%}
