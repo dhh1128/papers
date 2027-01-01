@@ -68,7 +68,7 @@ layout: meta
 - [Advice About Cybersecurity and Privacy](acp.md) (2023-06-06)
 
 ## Positions
-- [Change of Shift](change-of-shift.md) (2026-12-31)
+- [Vet Once, Recognize Often](vet-once.md) (2026-12-31)
 - [The Wash and the Water](wash-water.md) (2026-11-20)
 - [What Does Telco Need? Requirements for Organizational Identity Evidence](telco-ev-reqs.md) (2026-03-11)
 - [Why X509 Certs Should Be Secondary Evidence of Org Identity](x509-prob.md) (2024-11-15)

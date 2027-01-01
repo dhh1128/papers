@@ -1,17 +1,17 @@
 ---
-title: "Change of Shift"
+title: "Vet Once, Recognize Often"
 author: "Daniel Hardman"
 date: 2026-12-31
 category: Positions
 citations: acm
 item_id: CC-POS-261203
 language: "en"
-pdf_url: https://dhh1128.github.io/papers/change-of-shift.pdf
+pdf_url: https://dhh1128.github.io/papers/vet-once.pdf
 version: "1.0"
 revision_date: 2026-12-31
 keywords: "administrative trust, cryptographic trust, PKI, X.509, key continuity, certificate renewal, KERI"
 abstract: "Public key infrastructure (PKI)'s design choice to put a claim about a name and a claim about a key under one authority and one lifespan is suboptimal."
-image: /assets/cards/change-of-shift.png
+image: /assets/cards/vet-once.png
 description: "Public key infrastructure (PKI)'s design choice to put a claim about a name and a claim about a key under one authority and one lifespan is suboptimal."
 ---
 
